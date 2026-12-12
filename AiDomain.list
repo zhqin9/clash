@@ -1,5 +1,5 @@
 # 3rd part AI router
-#https://raw.githubusercontent.com/szkane/ClashRuleSet/refs/heads/main/Clash/Ruleset/AiDomain.list
+# https://raw.githubusercontent.com/szkane/ClashRuleSet/refs/heads/main/Clash/Ruleset/AiDomain.list
 
 DOMAIN-SUFFIX,cerebras.ai
 
